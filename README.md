@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ilias 👋
 
-<!--
-**ilias-anouar-dev/ilias-anouar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer with 2+ years of experience building modern web applications
+and browser automation solutions.
 
-Here are some ideas to get you started:
+## 💻 Tech Stack
+- Frontend: React, TypeScript, Tailwind CSS
+- Backend: Node.js, NestJS, Express
+- Database: PostgreSQL, MySQL
+- Automation: Puppeteer, Playwright, Selenium
+- Tools: Git, Docker (basic), REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I do
+- Build scalable full-stack applications
+- Design clean REST APIs
+- Automate web workflows and data extraction
+- Focus on performance, maintainability, and clean architecture
+
+## 📌 Featured Projects
+⬇️ Check the repositories below ⬇️
+
+📫 Contact: ilyasanouar01@gmail.com
